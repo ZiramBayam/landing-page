@@ -1,5 +1,5 @@
 # Landing Page
 
-Latihan HTML dan CSS untuk proyek Landing Page dari The Odin Project. Halaman ini berisi navigasi, bagian pembuka, deretan kartu informasi, kutipan, dan ajakan bertindak.
+An HTML and CSS exercise for The Odin Project. The page includes navigation, a hero section, information cards, a quote, and a call to action.
 
-Buka [index.html](index.html) di browser untuk melihat hasilnya. Pengaturan tampilan ada di [styles.css](styles.css).
+Open [index.html](index.html) in a browser to view the page. The styles are in [styles.css](styles.css).
